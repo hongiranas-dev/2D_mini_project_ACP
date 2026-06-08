@@ -1,4 +1,4 @@
-gcc --version#include <stdio.h>
+#include <stdio.h>
 #include <string.h>
 #include <math.h>
 
@@ -89,7 +89,7 @@ void saveState(){
 //day 3
 void restoreState(int idx){
     shapeCount=historyCount[idx];
-    memcpy(shapes, history[idx], sizeof(shapes));
+    memcpy(shapes, history[idx], sizeof(shapes);
 }
 
 void redraw(){
