@@ -1,0 +1,156 @@
+
+
+# Day 1 Commit
+
+### Prompt
+
+
+Create a basic 2D Graphics Editor in C.
+
+Requirements:
+- Create a canvas of size 40x80.
+- Initialize canvas with '_'.
+- Implement plot() function.
+- Implement displayCanvas().
+- Create Shape structure with:
+  - id
+  - active
+  - type
+  - coordinates
+  - radius
+  - drawing character
+- Add menu-driven program structure.
+- Support shape storage using an array.
+
+Do not implement drawing algorithms yet.
+Generate clean modular C code.
+```
+
+
+
+# Day 2 Commit
+
+### Prompt
+
+text
+Extend the existing 2D Graphics Editor.
+
+Add drawing support for:
+- Line using Bresenham algorithm
+- Rectangle
+- Circle
+- Triangle
+
+Requirements:
+- Create separate drawing functions:
+  drawLineCanvas()
+  drawRectangleCanvas()
+  drawCircleCanvas()
+  drawTriangleCanvas()
+
+Store shapes in memory and render them on the canvas.
+
+Keep previous code unchanged wherever possible.
+```
+
+
+
+# Day 3 Commit
+
+### Prompt
+
+
+Add Undo/Redo functionality to the 2D Graphics Editor.
+
+Requirements:
+- Maintain history stack
+- Save editor state before modifications
+- Implement:
+  saveState()
+  restoreState()
+- Support Undo
+- Support Redo
+
+Limit history size to 50 states.
+
+
+
+# Day 4 Commit
+
+### Prompt
+
+```text
+Enhance the 2D Graphics Editor.
+
+Add:
+- Object listing
+- Object identification by ID
+- Delete object feature
+- Modify object coordinates
+
+Requirements:
+- Create listObjects()
+- Create findShape()
+- Allow editing existing shapes
+
+Maintain compatibility with undo/redo system.
+```
+
+
+
+# Day 5 Commit
+
+### Prompt
+
+```text
+Add transformation operations to the 2D Graphics Editor.
+
+Requirements:
+- Pan (translate) objects
+- Scale objects
+- Update shape coordinates after transformations
+- Support Line Rectangle Circle and Triangle
+
+Integrate with existing menu system and undo redo mechanism.
+```
+
+
+
+# Day 6 Commit
+
+### Prompt
+
+```text
+Add file persistence support to the 2D Graphics Editor.
+
+Requirements:
+- Save all shapes to a file
+- Load shapes from a file
+- Use binary serialization for Shape structures
+- Implement:
+  saveToFile()
+  loadFromFile()
+
+Ensure loaded objects can still be edited and rendered.
+```
+
+
+# Final Cleanup Commit
+
+### Prompt
+
+```text
+Review the complete 2D Graphics Editor project.
+
+Tasks:
+- Remove duplicate menu branches
+- Fix triangle creation issues
+- Improve code formatting
+- Add comments
+- Improve readability
+- Verify undo redo behavior
+- Verify save/load functionality
+
+Do not change existing features unless fixing bugs.
+```
+
